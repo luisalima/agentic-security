@@ -565,7 +565,7 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 ### [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)
 **Open-source agent gateway**
 
-Apache 2.0. Agent Gateway covers the AI, MCP and A2A gateways in one platform.
+Apache 2.0. Agent Gateway covers the AI, MCP and A2A gateways in one platform. Source: [github.com/NeuralTrust/TrustGate](https://github.com/NeuralTrust/TrustGate).
 
 ---
 
