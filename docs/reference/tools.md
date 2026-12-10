@@ -604,17 +604,17 @@ The space below is still rapidly consolidating. Quick descriptions; check the qu
 
 ## Feature Comparison Matrix
 
-| Feature | LLM Guard | NeMo | Promptfoo | Prompt Guard 2 | Garak | Prompt Shields | Lakera | DeepTeam | AgentDojo |
-|---------|-----------|------|-----------|----------------|-------|----------------|--------|----------|-----------|
-| Runtime Protection | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ (guards) | ✗ |
-| Input Scanning | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Output Scanning | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ | ✓ | ✗ |
-| Red Teaming | ✗ | ✗ | ✓ | ✗ | ✓ | ✗ | ✗ | ✓ | ✓ (benchmark) |
-| Agentic Focus | ✗ | partial | partial | ✗ | partial | ✗ | ✗ | ✓ | ✓ |
-| ML Classifier | ✓ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ |
-| Dialog Control | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
-| Self-Hosted | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | Enterprise | ✓ | ✓ |
-| Open Source | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ |
+| Feature | LLM Guard | NeMo | Promptfoo | Prompt Guard 2 | Garak | Prompt Shields | Lakera | DeepTeam | AgentDojo | TrustGuard |
+|---------|-----------|------|-----------|----------------|-------|----------------|--------|----------|-----------|-----------|
+| Runtime Protection | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ (guards) | ✗ | ✓ |
+| Input Scanning | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Output Scanning | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ | ✓ | ✗ | ✓ |
+| Red Teaming | ✗ | ✗ | ✓ | ✗ | ✓ | ✗ | ✗ | ✓ | ✓ (benchmark) | ✗ |
+| Agentic Focus | ✗ | partial | partial | ✗ | partial | ✗ | ✗ | ✓ | ✓ | ✓ |
+| ML Classifier | ✓ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✓ |
+| Dialog Control | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Self-Hosted | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | Enterprise | ✓ | ✓ | Enterprise |
+| Open Source | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✗ |
 
 ---
 
