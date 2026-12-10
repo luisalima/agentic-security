@@ -50,7 +50,7 @@ A comprehensive comparison of tools for defending against prompt injection and o
 | [Zenity](https://zenity.io/) | Agent Security | Commercial | Low-code agent governance (Copilot, Power Platform, Agentforce) | ✅ Active |
 | [Operant AI](https://operant.ai/) | Agent Security | Commercial | Endpoint-level coding-agent + MCP runtime defense | ✅ Active |
 | [Salt Agentic](https://salt.security/agentic-ai) | Agent Security | Commercial | API security extended to LLM / MCP / agent traffic | ✅ Active |
-| [NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security) | Agent Security | Commercial | Shadow-agent discovery, governance and enforcement | ✅ Active |
+| [NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security) | Agent Security | Commercial | Runtime verdicts on prompts, responses and tool calls | ✅ Active |
 
 ---
 
@@ -439,7 +439,7 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 ---
 
 ### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
-**Open-source, security-first agent gateway**
+**Open-source gateway for LLM, MCP and A2A traffic**
 
 | Traffic | Detail |
 |---------|--------|
@@ -448,8 +448,8 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 | Agents | Other agents over A2A, with pinned agent cards, task ownership and delegated identity |
 | Policies | Rate limits, budgets, model and tool allowlists, guardrails (TrustGuard, OpenAI Moderation, Azure Content Safety, Bedrock Guardrails, Google Model Armor, regex) |
 
-**Pros:** Apache 2.0; one identity model, policy engine and telemetry across AI, MCP and agent traffic; self-hostable
-**Cons:** Enterprise features are paid
+**Pros:** Apache 2.0; caller identity, policies and telemetry applied across AI, MCP and agent traffic; self-hostable
+**Cons:** Self-hosting runs on Postgres and Redis (data planes can run without a database)
 
 ---
 
@@ -576,11 +576,11 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 | Module | Detail |
 |--------|--------|
 | Collectors | Integration points (gateway, SDK, coding-agent plugin, agent platform) that send traffic to TrustGuard and apply its verdict |
-| Policies | Gates plus detector rules per collector; one verdict per event (block, ask, transform, report, allow); Observe mode before enforcing |
+| Policies | Per-collector detector controls (monitor, mask or block per target) and exceptions; one status per event (allow, report, skip, transform, ask, block), enforced as far as the collector's host agent allows |
 | Detectors | Data loss prevention (PII and secrets, masked in flight), content security (jailbreaks, toxicity, custom topics, URL/document screening), agent & MCP security (indirect prompt injection in tool results) |
 
-**Pros:** One policy model across prompts, responses and tool calls (including MCP results); Observe mode before enforcing; collectors for TrustGate, LangChain and coding agents such as Claude Code and Cursor; free tier available
-**Cons:** Coverage is delivered through collectors for specific platforms
+**Pros:** One policy model across prompts, responses and tool calls (including MCP results); a monitor (report-only) setting to try policies before enforcing; collectors for TrustGate, LangChain and coding agents such as Claude Code and Cursor; free tier available
+**Cons:** Coverage is delivered through collectors for specific platforms, and what a collector can enforce depends on its host agent
 
 ---
 
@@ -667,7 +667,6 @@ Pick by what you need to do.
 
 ### Estate discovery
 - **[Bishop Fox AIMap](https://github.com/BishopFox/aimap)** — Shodan-style discovery of exposed MCP / Ollama / vLLM / LiteLLM / LangServe / Gradio / ComfyUI endpoints
-- **[NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)** — Shadow-agent discovery, governance and enforcement
 
 ### Research / learning
 - **This repo** — Build each defense from first principles in the notebooks
