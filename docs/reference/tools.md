@@ -439,7 +439,7 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 ---
 
 ### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
-**Open-source agent gateway for LLM, MCP and A2A traffic**
+**Open-source, security-first agent gateway**
 
 | Traffic | Detail |
 |---------|--------|
@@ -449,7 +449,7 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 | Policies | Rate limits, budgets, model and tool allowlists, guardrails (TrustGuard, OpenAI Moderation, Azure Content Safety, Bedrock Guardrails, Google Model Armor, regex) |
 
 **Pros:** Apache 2.0; one identity model, policy engine and telemetry across AI, MCP and agent traffic; self-hostable
-**Cons:** Self-hosting runs on Postgres and Redis (data planes can run without a database); enterprise features are paid
+**Cons:** Enterprise features are paid
 
 ---
 
@@ -579,8 +579,8 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 | Policies | Gates plus detector rules per collector; one verdict per event (block, ask, transform, report, allow); Observe mode before enforcing |
 | Detectors | Data loss prevention (PII and secrets, masked in flight), content security (jailbreaks, toxicity, custom topics, URL/document screening), agent & MCP security (indirect prompt injection in tool results) |
 
-**Pros:** One policy model across prompts, responses and tool calls (including MCP results); Observe mode before enforcing; collectors for TrustGate, LangChain and coding agents such as Claude Code and Cursor
-**Cons:** Commercial; not a gateway, so a collector must send traffic and apply verdicts; a collector without a matching policy inspects nothing until a default policy is attached
+**Pros:** One policy model across prompts, responses and tool calls (including MCP results); Observe mode before enforcing; collectors for TrustGate, LangChain and coding agents such as Claude Code and Cursor; free tier available
+**Cons:** Coverage is delivered through collectors for specific platforms
 
 ---
 
