@@ -46,9 +46,11 @@ A comprehensive comparison of tools for defending against prompt injection and o
 | [Pillar Security](https://www.pillar.security/) | AI Gateway | Commercial | Guardian Agent (Gartner 2026): prompts, responses, tools, MCP | ✅ Active |
 | [Aporia Guardrails](https://www.aporia.com/ai-guardrails/) | AI Gateway | Commercial | SLM-based guardrails, LiteLLM-native (Coralogix) | ✅ Active |
 | [WitnessAI](https://witness.ai/) | AI Gateway | Commercial | Intent-based behavioral detection (Observe / Protect / Control) | ✅ Active |
+| [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate) | Agent Gateway | Apache 2.0 | Open-source agent gateway: AI, MCP and A2A gateways in one platform | ✅ Active |
 | [Zenity](https://zenity.io/) | Agent Security | Commercial | Low-code agent governance (Copilot, Power Platform, Agentforce) | ✅ Active |
 | [Operant AI](https://operant.ai/) | Agent Security | Commercial | Endpoint-level coding-agent + MCP runtime defense | ✅ Active |
 | [Salt Agentic](https://salt.security/agentic-ai) | Agent Security | Commercial | API security extended to LLM / MCP / agent traffic | ✅ Active |
+| [NeuralTrust TrustGuard](https://docs.neuraltrust.ai/trustguard/overview) | Agent Security | Commercial | Finds shadow agents; governs, detects and enforces what each agent can do | ✅ Active |
 
 ---
 
@@ -473,6 +475,13 @@ Sibling products from Invariant Labs include `invariant-gateway` (LLM proxy) and
 
 ---
 
+### [NeuralTrust TrustGuard](https://docs.neuraltrust.ai/trustguard/overview)
+**Agent security: shadow-agent discovery, governance and enforcement**
+
+Commercial. Finds shadow agents, then governs, detects and enforces what each agent can do.
+
+---
+
 ## AI Gateways & Firewalls
 
 The 2025–2026 wave of commercial entrants treats LLM security as a network problem: inline proxies, edge WAFs, and SASE add-ons that classify prompts/responses before they reach the model. Compared to the OSS guardrails above, they trade composability for managed detection, multi-tenant observability, and SOC integration. Heavy consolidation in the past 12 months (Cisco/Robust Intelligence, Palo Alto/Protect AI, Check Point/Lakera, SentinelOne/Prompt Security, F5/CalypsoAI, Coralogix/Aporia, Snyk/Invariant Labs) means most "AI security" startups are now features inside a larger platform.
@@ -553,6 +562,13 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 
 ---
 
+### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
+**Open-source agent gateway**
+
+Apache 2.0. Agent Gateway covers the AI, MCP and A2A gateways in one platform.
+
+---
+
 ### Other commercial AI gateways
 
 The space below is still rapidly consolidating. Quick descriptions; check the quick-reference table at the top for status:
@@ -627,6 +643,7 @@ Pick by what you need to do.
 - **[Cisco MCP-Scanner](https://github.com/cisco-ai-defense/mcp-scanner)** — YARA + LLM-as-judge MCP scanner
 - **[MCP-Shield](https://github.com/riseandignite/mcp-shield)** — Detects tool poisoning in installed MCP servers
 - **[Docker MCP Gateway](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)** — Container isolation for MCP servers
+- **[NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)** — Open-source agent gateway: AI, MCP and A2A gateways in one platform
 - **[Invariant Guardrails](https://github.com/invariantlabs-ai/invariant)** — Runtime policy enforcement for tool calls
 - **[Agentic Radar](https://github.com/splx-ai/agentic-radar)** — Static analysis of LangGraph / CrewAI / OpenAI Agents / AutoGen / n8n pipelines
 
@@ -635,6 +652,7 @@ Pick by what you need to do.
 
 ### Estate discovery
 - **[Bishop Fox AIMap](https://github.com/BishopFox/aimap)** — Shodan-style discovery of exposed MCP / Ollama / vLLM / LiteLLM / LangServe / Gradio / ComfyUI endpoints
+- **[NeuralTrust TrustGuard](https://docs.neuraltrust.ai/trustguard/overview)** — Agent security: finds shadow agents, then governs and enforces
 
 ### Research / learning
 - **This repo** — Build each defense from first principles in the notebooks
