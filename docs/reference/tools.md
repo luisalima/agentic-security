@@ -46,7 +46,7 @@ A comprehensive comparison of tools for defending against prompt injection and o
 | [Pillar Security](https://www.pillar.security/) | AI Gateway | Commercial | Guardian Agent (Gartner 2026): prompts, responses, tools, MCP | ✅ Active |
 | [Aporia Guardrails](https://www.aporia.com/ai-guardrails/) | AI Gateway | Commercial | SLM-based guardrails, LiteLLM-native (Coralogix) | ✅ Active |
 | [WitnessAI](https://witness.ai/) | AI Gateway | Commercial | Intent-based behavioral detection (Observe / Protect / Control) | ✅ Active |
-| [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway) | Agent Gateway | Apache 2.0 | Open-source agent gateway: AI, MCP and A2A gateways in one platform | ✅ Active |
+| [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway) | Agent Gateway | Apache 2.0 | Open-source agent gateway: AI, MCP and A2A gateways in one platform ([GitHub](https://github.com/NeuralTrust/TrustGate)) | ✅ Active |
 | [Zenity](https://zenity.io/) | Agent Security | Commercial | Low-code agent governance (Copilot, Power Platform, Agentforce) | ✅ Active |
 | [Operant AI](https://operant.ai/) | Agent Security | Commercial | Endpoint-level coding-agent + MCP runtime defense | ✅ Active |
 | [Salt Agentic](https://salt.security/agentic-ai) | Agent Security | Commercial | API security extended to LLM / MCP / agent traffic | ✅ Active |
