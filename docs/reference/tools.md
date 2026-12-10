@@ -438,21 +438,6 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 
 ---
 
-### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
-**Open-source, security-first agent gateway**
-
-| Traffic | Detail |
-|---------|--------|
-| LLM | 17 model providers, reached through the API dialect the client already speaks |
-| MCP | Upstream MCP servers and OpenAPI services exposed as tools behind one endpoint |
-| Agents | Other agents over A2A, with pinned agent cards, task ownership and delegated identity |
-| Policies | Rate limits, budgets, model and tool allowlists, guardrails (TrustGuard, OpenAI Moderation, Azure Content Safety, Bedrock Guardrails, Google Model Armor, regex) |
-
-**Pros:** Apache 2.0; one identity model, policy engine and telemetry across AI, MCP and agent traffic; self-hostable
-**Cons:** Enterprise features are paid
-
----
-
 ### [Agentic Radar](https://github.com/splx-ai/agentic-radar)
 **CLI scanner for agentic workflow security**
 
@@ -493,6 +478,8 @@ Sibling products from Invariant Labs include `invariant-gateway` (LLM proxy) and
 ## AI Gateways & Firewalls
 
 The 2025–2026 wave of commercial entrants treats LLM security as a network problem: inline proxies, edge WAFs, and SASE add-ons that classify prompts/responses before they reach the model. Compared to the OSS guardrails above, they trade composability for managed detection, multi-tenant observability, and SOC integration. Heavy consolidation in the past 12 months (Cisco/Robust Intelligence, Palo Alto/Protect AI, Check Point/Lakera, SentinelOne/Prompt Security, F5/CalypsoAI, Coralogix/Aporia, Snyk/Invariant Labs) means most "AI security" startups are now features inside a larger platform.
+
+TrustGate, an open-source gateway, is listed alongside them.
 
 ### [Cloudflare Firewall for AI](https://developers.cloudflare.com/waf/detections/firewall-for-ai/)
 **Edge WAF detection for prompt injection**
@@ -582,6 +569,21 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 
 **Pros:** One policy model across prompts, responses and tool calls (including MCP results); a monitor (report-only) setting to try policies before enforcing; collectors for TrustGate, LangChain and coding agents such as Claude Code and Cursor; free tier available
 **Cons:** Coverage is delivered through collectors for specific platforms, and what a collector can enforce depends on its host agent
+
+---
+
+### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
+**Open-source, security-first agent gateway**
+
+| Traffic | Detail |
+|---------|--------|
+| LLM | 17 model providers, reached through the API dialect the client already speaks |
+| MCP | Upstream MCP servers and OpenAPI services exposed as tools behind one endpoint |
+| Agents | Other agents over A2A, with pinned agent cards, task ownership and delegated identity |
+| Policies | Rate limits, budgets, model and tool allowlists, guardrails (TrustGuard, OpenAI Moderation, Azure Content Safety, Bedrock Guardrails, Google Model Armor, regex) |
+
+**Pros:** Apache 2.0; one identity model, policy engine and telemetry across AI, MCP and agent traffic; self-hostable
+**Cons:** Enterprise features are paid
 
 ---
 
@@ -689,6 +691,7 @@ For SOC/network-layer coverage across your AI estate:
 - **[Palo Alto Prisma AIRS](https://docs.paloaltonetworks.com/ai-runtime-security)** — Inline injection + DLP in PAN SASE estates
 - **[F5 AI Guardrails](https://www.f5.com/products/ai-guardrails)** — Network-layer proxy (includes CalypsoAI)
 - **[Straiker](https://www.straiker.ai/)** — Agentic-first runtime + red team
+- **[NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)** — Open-source agent gateway covering the AI, MCP and A2A gateways
 - **[HiddenLayer AISec](https://hiddenlayer.com/)** — Model supply-chain scanning + AI Detection & Response
 - **[Wiz AI-SPM](https://www.wiz.io/solutions/ai-spm)** — AI inventory + posture management across cloud providers
 
