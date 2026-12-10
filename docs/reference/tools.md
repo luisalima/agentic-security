@@ -555,6 +555,20 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 
 ---
 
+### [NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)
+**Runtime security for AI agents: inspects prompts, responses and tool activity, then returns a verdict to enforce**
+
+| Module | Detail |
+|--------|--------|
+| Collectors | Integration points (gateway, SDK, coding-agent plugin, agent platform) that send traffic to TrustGuard and apply its verdict |
+| Policies | Gates plus detector rules per collector; one verdict per event (block, ask, transform, report, allow); Observe mode before enforcing |
+| Detectors | Data loss prevention (PII and secrets, masked in flight), content security (jailbreaks, toxicity, custom topics, URL/document screening), agent & MCP security (indirect prompt injection in tool results) |
+
+**Pros:** One policy model across prompts, responses and tool calls (including MCP results); Observe mode before enforcing; integrates with TrustGate, LiteLLM, Portkey, LangChain and coding agents such as Claude Code and Cursor
+**Cons:** Commercial; not a gateway, so a collector must send traffic and apply verdicts; a collector without a matching policy inspects nothing until a default policy is attached
+
+---
+
 ### Other commercial AI gateways
 
 The space below is still rapidly consolidating. Quick descriptions; check the quick-reference table at the top for status:
@@ -569,7 +583,6 @@ The space below is still rapidly consolidating. Quick descriptions; check the qu
 - **[Zenity](https://zenity.io/)** — Build-time + runtime governance for low-code agents (Copilot Studio, Power Platform, Agentforce). Co-author of the OWASP Top 10 for Agentic Apps.
 - **[Operant AI](https://operant.ai/)** — May 2026 launched Endpoint Protector for coding-agent + MCP visibility. Publishes the "2026 Guide to Securing MCP" (Shadow Escape zero-click research).
 - **[Salt Security Agentic Platform](https://salt.security/agentic-ai)** — Extends Salt's API-security telemetry to LLM/MCP/agent traffic (AG-SPM + AG-DR).
-- **[NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)** — Finds shadow agents, then governs, detects and enforces what each agent can do.
 - **[Protect AI Recon + Sightline](https://protectai.com/)** — Protect AI's red-teaming product and AI/ML CVE feed (separate from their LLM Guard library above).
 
 ---
