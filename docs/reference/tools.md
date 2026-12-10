@@ -46,7 +46,7 @@ A comprehensive comparison of tools for defending against prompt injection and o
 | [Pillar Security](https://www.pillar.security/) | AI Gateway | Commercial | Guardian Agent (Gartner 2026): prompts, responses, tools, MCP | ✅ Active |
 | [Aporia Guardrails](https://www.aporia.com/ai-guardrails/) | AI Gateway | Commercial | SLM-based guardrails, LiteLLM-native (Coralogix) | ✅ Active |
 | [WitnessAI](https://witness.ai/) | AI Gateway | Commercial | Intent-based behavioral detection (Observe / Protect / Control) | ✅ Active |
-| [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate) | Agent Gateway | Apache 2.0 | Open-source agent gateway: AI, MCP and A2A gateways in one platform | ✅ Active |
+| [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway) | Agent Gateway | Apache 2.0 | Open-source agent gateway: AI, MCP and A2A gateways in one platform | ✅ Active |
 | [Zenity](https://zenity.io/) | Agent Security | Commercial | Low-code agent governance (Copilot, Power Platform, Agentforce) | ✅ Active |
 | [Operant AI](https://operant.ai/) | Agent Security | Commercial | Endpoint-level coding-agent + MCP runtime defense | ✅ Active |
 | [Salt Agentic](https://salt.security/agentic-ai) | Agent Security | Commercial | API security extended to LLM / MCP / agent traffic | ✅ Active |
@@ -562,7 +562,7 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 
 ---
 
-### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
+### [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)
 **Open-source agent gateway**
 
 Apache 2.0. Agent Gateway covers the AI, MCP and A2A gateways in one platform.
@@ -643,7 +643,7 @@ Pick by what you need to do.
 - **[Cisco MCP-Scanner](https://github.com/cisco-ai-defense/mcp-scanner)** — YARA + LLM-as-judge MCP scanner
 - **[MCP-Shield](https://github.com/riseandignite/mcp-shield)** — Detects tool poisoning in installed MCP servers
 - **[Docker MCP Gateway](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)** — Container isolation for MCP servers
-- **[NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)** — Open-source agent gateway: AI, MCP and A2A gateways in one platform
+- **[NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)** — Open-source agent gateway: AI, MCP and A2A gateways in one platform
 - **[Invariant Guardrails](https://github.com/invariantlabs-ai/invariant)** — Runtime policy enforcement for tool calls
 - **[Agentic Radar](https://github.com/splx-ai/agentic-radar)** — Static analysis of LangGraph / CrewAI / OpenAI Agents / AutoGen / n8n pipelines
 
