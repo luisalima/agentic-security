@@ -439,7 +439,7 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 ---
 
 ### [NeuralTrust TrustGate](https://github.com/NeuralTrust/TrustGate)
-**Open-source gateway for LLM, MCP and A2A traffic**
+**Open-source, security-first agent gateway**
 
 | Traffic | Detail |
 |---------|--------|
@@ -448,8 +448,8 @@ Originally `invariantlabs-ai/mcp-scan`. **Snyk acquired Invariant Labs in 2025**
 | Agents | Other agents over A2A, with pinned agent cards, task ownership and delegated identity |
 | Policies | Rate limits, budgets, model and tool allowlists, guardrails (TrustGuard, OpenAI Moderation, Azure Content Safety, Bedrock Guardrails, Google Model Armor, regex) |
 
-**Pros:** Apache 2.0; caller identity, policies and telemetry applied across AI, MCP and agent traffic; self-hostable
-**Cons:** Self-hosting runs on Postgres and Redis (data planes can run without a database)
+**Pros:** Apache 2.0; one identity model, policy engine and telemetry across AI, MCP and agent traffic; self-hostable
+**Cons:** Enterprise features are paid
 
 ---
 
