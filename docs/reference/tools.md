@@ -670,7 +670,6 @@ Pick by what you need to do.
 
 ### Estate discovery
 - **[Bishop Fox AIMap](https://github.com/BishopFox/aimap)** — Shodan-style discovery of exposed MCP / Ollama / vLLM / LiteLLM / LangServe / Gradio / ComfyUI endpoints
-- **[NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)** — Discovers the agents running in a company, including shadow agents
 
 ### Research / learning
 - **This repo** — Build each defense from first principles in the notebooks
@@ -691,6 +690,7 @@ For SOC/network-layer coverage across your AI estate:
 - **[Palo Alto Prisma AIRS](https://docs.paloaltonetworks.com/ai-runtime-security)** — Inline injection + DLP in PAN SASE estates
 - **[F5 AI Guardrails](https://www.f5.com/products/ai-guardrails)** — Network-layer proxy (includes CalypsoAI)
 - **[Straiker](https://www.straiker.ai/)** — Agentic-first runtime + red team
+- **[NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)** — Runtime security and agent discovery for AI agents
 - **[NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)** — Open-source agent gateway covering the AI, MCP and A2A gateways
 - **[HiddenLayer AISec](https://hiddenlayer.com/)** — Model supply-chain scanning + AI Detection & Response
 - **[Wiz AI-SPM](https://www.wiz.io/solutions/ai-spm)** — AI inventory + posture management across cloud providers
