@@ -46,9 +46,11 @@ A comprehensive comparison of tools for defending against prompt injection and o
 | [Pillar Security](https://www.pillar.security/) | AI Gateway | Commercial | Guardian Agent (Gartner 2026): prompts, responses, tools, MCP | ✅ Active |
 | [Aporia Guardrails](https://www.aporia.com/ai-guardrails/) | AI Gateway | Commercial | SLM-based guardrails, LiteLLM-native (Coralogix) | ✅ Active |
 | [WitnessAI](https://witness.ai/) | AI Gateway | Commercial | Intent-based behavioral detection (Observe / Protect / Control) | ✅ Active |
+| [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway) | Agent Gateway | Apache 2.0 | Open-source agent gateway — AI, MCP and A2A gateways in one platform ([GitHub](https://github.com/NeuralTrust/TrustGate)) | ✅ Active |
 | [Zenity](https://zenity.io/) | Agent Security | Commercial | Low-code agent governance (Copilot, Power Platform, Agentforce) | ✅ Active |
 | [Operant AI](https://operant.ai/) | Agent Security | Commercial | Endpoint-level coding-agent + MCP runtime defense | ✅ Active |
 | [Salt Agentic](https://salt.security/agentic-ai) | Agent Security | Commercial | API security extended to LLM / MCP / agent traffic | ✅ Active |
+| [NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security) | Agent Security | Commercial | Agent discovery and runtime verdicts on prompts, responses and tool calls | ✅ Active |
 
 ---
 
@@ -477,6 +479,8 @@ Sibling products from Invariant Labs include `invariant-gateway` (LLM proxy) and
 
 The 2025–2026 wave of commercial entrants treats LLM security as a network problem: inline proxies, edge WAFs, and SASE add-ons that classify prompts/responses before they reach the model. Compared to the OSS guardrails above, they trade composability for managed detection, multi-tenant observability, and SOC integration. Heavy consolidation in the past 12 months (Cisco/Robust Intelligence, Palo Alto/Protect AI, Check Point/Lakera, SentinelOne/Prompt Security, F5/CalypsoAI, Coralogix/Aporia, Snyk/Invariant Labs) means most "AI security" startups are now features inside a larger platform.
 
+TrustGate, an open-source gateway, is listed alongside them.
+
 ### [Cloudflare Firewall for AI](https://developers.cloudflare.com/waf/detections/firewall-for-ai/)
 **Edge WAF detection for prompt injection**
 
@@ -550,6 +554,36 @@ Pair with **Cloudflare AI Gateway** + Gateway for Shadow MCP discovery and per-e
 
 **Pros:** Pure-play agentic focus (vs. WAF-style retrofits); 98.1% claimed detection
 **Cons:** Newer vendor; smaller ecosystem than Cisco/Palo Alto
+
+---
+
+### [NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)
+**Runtime security and discovery for AI agents**
+
+| Module | Detail |
+|--------|--------|
+| Collectors | Integration points (gateway, SDK, coding-agent plugin) that apply TrustGuard's verdict |
+| Policies | Per-collector monitor, mask or block controls, with exceptions |
+| Detectors | Data loss prevention, content security, agent & MCP security |
+| AI-SPM | Agent discovery and inventory, including shadow agents |
+
+**Pros:** One policy model across prompts, responses and tool calls; free tier available
+**Cons:** Coverage is delivered through collectors for specific platforms
+
+---
+
+### [NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)
+**Open-source, security-first agent gateway**
+
+| Traffic | Detail |
+|---------|--------|
+| LLM | 17 model providers, reached through the API dialect the client already speaks |
+| MCP | Upstream MCP servers and OpenAPI services exposed as tools behind one endpoint |
+| Agents | Other agents over A2A, with pinned agent cards and delegated identity |
+| Policies | Rate limits, budgets, model and tool allowlists, guardrails |
+
+**Pros:** Apache 2.0; one identity model and policy engine across AI, MCP and agent traffic; self-hostable
+**Cons:** Enterprise features are paid
 
 ---
 
@@ -627,6 +661,7 @@ Pick by what you need to do.
 - **[Cisco MCP-Scanner](https://github.com/cisco-ai-defense/mcp-scanner)** — YARA + LLM-as-judge MCP scanner
 - **[MCP-Shield](https://github.com/riseandignite/mcp-shield)** — Detects tool poisoning in installed MCP servers
 - **[Docker MCP Gateway](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)** — Container isolation for MCP servers
+- **[NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)** — Open-source agent gateway covering the AI, MCP and A2A gateways
 - **[Invariant Guardrails](https://github.com/invariantlabs-ai/invariant)** — Runtime policy enforcement for tool calls
 - **[Agentic Radar](https://github.com/splx-ai/agentic-radar)** — Static analysis of LangGraph / CrewAI / OpenAI Agents / AutoGen / n8n pipelines
 
@@ -655,6 +690,8 @@ For SOC/network-layer coverage across your AI estate:
 - **[Palo Alto Prisma AIRS](https://docs.paloaltonetworks.com/ai-runtime-security)** — Inline injection + DLP in PAN SASE estates
 - **[F5 AI Guardrails](https://www.f5.com/products/ai-guardrails)** — Network-layer proxy (includes CalypsoAI)
 - **[Straiker](https://www.straiker.ai/)** — Agentic-first runtime + red team
+- **[NeuralTrust TrustGuard](https://neuraltrust.ai/ai-agent-security)** — Runtime security and agent discovery for AI agents
+- **[NeuralTrust TrustGate](https://neuraltrust.ai/ai-gateway)** — Open-source agent gateway covering the AI, MCP and A2A gateways
 - **[HiddenLayer AISec](https://hiddenlayer.com/)** — Model supply-chain scanning + AI Detection & Response
 - **[Wiz AI-SPM](https://www.wiz.io/solutions/ai-spm)** — AI inventory + posture management across cloud providers
 
